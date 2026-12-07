@@ -1,0 +1,5 @@
+/playwright-profile/
+node_modules/
+/capture/
+**/*_ignore
+**/.DS_Store
